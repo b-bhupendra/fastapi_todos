@@ -1,12 +1,12 @@
 from database import Base
-from sqlalchemy import Column , Integer, String , Boolean
+from sqlalchemy.orm import Mapped, mapped_column
 
 class Todos(Base):
     __tablename__ = "todos"
 
-    id = Column(Integer, primary_key=True , index=True)
-    title = Column(String , index=True)
-    description = Column(String , index=True)
-    priority = Column(Integer , index=True)
-    completed = Column(Boolean , default=False)
+    id: Mapped[int] = mapped_column(primary_key=True, index=True)
+    title: Mapped[str] = mapped_column(index=True)
+    description: Mapped[str] = mapped_column(index=True)
+    priority: Mapped[int] = mapped_column(index=True)
+    completed: Mapped[bool] = mapped_column(default=False)
     
