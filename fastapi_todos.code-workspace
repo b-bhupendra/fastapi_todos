@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"python.languageServer": "Pylance",
+		"python.defaultInterpreterPath": "C:/Users/homelap/Projects/fastapi_todos/.venv/Scripts/python.exe",
+		"python.interpreterPath": "C:/Users/homelap/Projects/fastapi_todos/.venv/Scripts/python.exe",
+		"python.analysis.venvPath": "${workspaceFolder}",
+		"python.analysis.venv": ".venv"
+	}
+}

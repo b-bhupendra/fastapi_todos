@@ -1,0 +1,6 @@
+.venv
+.vscode
+.git
+__pycache__
+todos.db
+*.code-workspace

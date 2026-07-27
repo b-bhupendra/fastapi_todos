@@ -1,0 +1,13 @@
+{
+  "python.defaultInterpreterPath": "C:/Users/homelap/Projects/fastapi_todos/.venv/Scripts/python.exe",
+  "python.interpreterPath": "C:/Users/homelap/Projects/fastapi_todos/.venv/Scripts/python.exe",
+  "python.languageServer": "Default",
+  "python.analysis.venvPath": "${workspaceFolder}",
+  "python.analysis.venv": ".venv",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/.venv/Lib/site-packages"
+  ],
+  "python.autoComplete.extraPaths": [
+    "${workspaceFolder}/.venv/Lib/site-packages"
+  ]
+}
